@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17132d">
+  <title>Hari Spesialmu ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="floating-hearts" aria-hidden="true">♡　✦　♡　✧　♡</div>
+
+  <main>
+    <section class="screen active" id="welcome">
+      <div class="eyebrow">A LITTLE SURPRISE FOR YOU</div>
+      <div class="moon">✦</div>
+      <h1>Hey, birthday star!<br><span>Siapa nama orang spesial hari ini?</span></h1>
+      <p class="intro">Ada sesuatu yang kecil, tapi dibuat dengan banyak rasa sayang. Isi namamu dulu, ya.</p>
+      <form id="nameForm" class="name-form">
+        <input id="guestName" type="text" maxlength="28" placeholder="Tulis namamu di sini..." autocomplete="given-name" required>
+        <button class="primary" type="submit">Buka kejutan <span>→</span></button>
+      </form>
+      <p class="tiny">Dibuat khusus untuk seseorang yang berharga ♡</p>
+    </section>
+
+    <section class="screen" id="celebrate">
+      <div class="eyebrow">TODAY IS ALL ABOUT YOU</div>
+      <div class="badge">🎂 &nbsp; IT'S YOUR DAY &nbsp; 🎂</div>
+      <h1 class="big-title">Happy Birthday,<br><span id="nameDisplay">Bestie</span>!</h1>
+      <p class="lead">Hari ini dunia punya alasan ekstra untuk tersenyum: karena kamu ada. ✨</p>
+      <div class="cake-wrap">
+        <div class="cake">
+          <div class="candle" id="candle"><i></i></div>
+          <div class="icing"></div><div class="cake-top"></div>
+          <div class="cake-middle"></div><div class="cake-bottom"></div>
+          <div class="plate"></div>
+        </div>
+      </div>
+      <p class="hint">🕯️ Tiup lilinnya dengan menekan tombol di bawah!</p>
+      <button class="primary" id="blowBtn">Aku tiup lilinnya! ✨</button>
+      <div class="actions">
+        <button class="ghost" id="musicBtn">♫ Putar musik</button>
+        <button class="ghost" id="nextToGame">Lanjutkan →</button>
+      </div>
+      <p class="tiny" id="musicStatus">Musik instrumental akan mulai saat kamu menekan tombol.</p>
+    </section>
+
+    <section class="screen" id="game">
+      <div class="eyebrow">A TINY BIRTHDAY GAME</div>
+      <h2>Mini game: Tangkap bintangnya! ⭐</h2>
+      <p class="lead">Klik bintang sebanyak mungkin dalam 15 detik. Ayo, kumpulkan harapan baik!</p>
+      <div class="score-row"><span>Skor: <b id="score">0</b></span><span>Waktu: <b id="time">15</b>s</span></div>
+      <div id="gameArea" class="game-area"><div class="game-start">Tekan mulai, lalu tangkap bintangnya!</div></div>
+      <button class="primary" id="startGame">Mulai permainan</button>
+      <p class="game-result" id="gameResult"></p>
+      <button class="ghost hidden" id="toMessage">Aku mau baca pesannya →</button>
+    </section>
+
+    <section class="screen" id="message">
+      <div class="eyebrow">A MESSAGE FROM THE HEART</div>
+      <div class="envelope">💌</div>
+      <h2>Untuk <span id="letterName">kamu</span>,</h2>
+      <div class="letter">
+        <p>Selamat ulang tahun, yaa! 🤍</p>
+        <p>Semoga di umur yang baru ini, hal-hal baik semakin sering menemukanmu. Semoga langkahmu dimudahkan, hatimu dikuatkan, dan semua doa yang kamu simpan diam-diam satu per satu menemukan jalannya.</p>
+        <p>Kalau suatu hari dunia terasa ramai tapi kamu tetap merasa sendiri, ingat ya: kamu berarti. Ada orang-orang yang peduli, yang ingin melihatmu bahagia, dan yang bersyukur karena kamu hadir di dunia ini.</p>
+        <p>Nikmati hari ini. Kamu nggak harus selalu kuat, nggak harus selalu baik-baik saja. Cukup jadi dirimu sendiri—itu sudah lebih dari cukup. Semoga tahun ini penuh cerita indah, tawa tulus, dan kejutan yang menyenangkan.</p>
+        <p class="signature">Dengan banyak doa baik,<br><strong>Aku dan orang-orang yang menyayangimu ♡</strong></p>
+      </div>
+      <button class="primary" id="finalBtn">Ada satu hal lagi... ✨</button>
+    </section>
+
+    <section class="screen" id="final">
+      <div class="eyebrow">ONE LAST THING</div>
+      <div class="big-heart">♡</div>
+      <h1 class="big-title">You are loved,<br><span id="finalName">always.</span></h1>
+      <p class="lead">Jangan lupa bahagia, jangan lupa istirahat, dan jangan pernah merasa kamu harus melewati semuanya sendirian.</p>
+      <div class="wish-card">“Semoga hidup memperlakukanmu selembut kamu pantas menerimanya.”</div>
+      <button class="primary" id="confettiBtn">Rayakan sekali lagi! 🎉</button>
+      <button class="ghost" id="restartBtn">Ulangi dari awal ↺</button>
+    </section>
+  </main>
+
+  <div id="confettiLayer" aria-hidden="true"></div>
+  <audio id="birthdayAudio" src="lagu.mp3" preload="none" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
